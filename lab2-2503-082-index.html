@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>春韵 - 数字展销平台</title>
+    <!-- 引入外部CSS -->
+    <link rel="stylesheet" href="css/lab2-班级-学号后3位-index.css">
+</head>
+<body>
+    <!-- 1. 头部区域 (固定定位) -->
+    <header class="header">
+        <div class="logo">春韵 CHUNYUN</div>
+        <nav class="nav-menu">
+            <ul>
+                <li><a href="#">首页</a></li>
+                <li><a href="#">图书分类</a></li>
+                <li><a href="#">新书上市</a></li>
+                <li><a href="#">促销信息</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- 2. 主体内容区 (三栏浮动布局) -->
+    <main class="main-container">
+        <!-- 左侧栏：图书分类导航 (相对定位) -->
+        <aside class="sidebar-left">
+            <h3>图书分类导航</h3>
+            <ul>
+                <li><a href="#">文学小说</a></li>
+                <li><a href="#">历史传记</a></li>
+                <li><a href="#">科技科普</a></li>
+                <li><a href="#">少儿读物</a></li>
+            </ul>
+        </aside>
+
+        <!-- 中间栏：图书展示区 -->
+        <section class="content-middle">
+            <h2>图书展示区</h2>
+            <div class="book-grid">
+                <!-- 第一排商品，添加hover-effect类 -->
+                <div class="book-item hover-effect">
+                    <img src="../img/book1.jpg" alt="书1">
+                    <p>春日诗集</p>
+                    <p class="price">¥29.9</p>
+                </div>
+                <div class="book-item hover-effect">
+                    <img src="../img/book2.jpg" alt="书2">
+                    <p>农耕技术</p>
+                    <p class="price">¥39.9</p>
+                </div>
+                <div class="book-item hover-effect">
+                    <img src="../img/book3.jpg" alt="书3">
+                    <p>花鸟图鉴</p>
+                    <p class="price">¥49.9</p>
+                </div>
+                <!-- 其他商品 -->
+                <div class="book-item">
+                    <img src="../img/book4.jpg" alt="书4">
+                    <p>散文选</p>
+                    <p class="price">¥25.9</p>
+                </div>
+            </div>
+
+            <!-- 热门推荐 (浮动排列) -->
+            <div class="hot-recommend">
+                <h3>热门推荐</h3>
+                <ul>
+                    <li><a href="#">经典文学</a></li>
+                    <li><a href="#">畅销新书</a></li>
+                    <li><a href="#">特价好书</a></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 右侧栏：促销信息 (固定定位) -->
+        <aside class="sidebar-right">
+            <h3>促销信息</h3>
+            <p>全场满100减30</p>
+            <p>新用户首单8折</p>
+        </aside>
+    </main>
+
+    <!-- 可选：新书上市 (Table布局) -->
+    <section class="new-books">
+        <h2>新书上市</h2>
+        <table border="1" cellpadding="8" cellspacing="0">
+            <tr>
+                <th>书名</th>
+                <th>作者</th>
+                <th>出版日期</th>
+            </tr>
+            <tr>
+                <td>春之韵</td>
+                <td>朱自清</td>
+                <td>2026-04-01</td>
+            </tr>
+        </table>
+    </section>
+
+</body>
+</html>
